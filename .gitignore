@@ -1,15 +1,15 @@
-# Java/Gradle
-/app/build/
-/app/.gradle/
-*.log
-
 # Terraform
-/terraform/.terraform/
-/terraform/*.tfstate
-/terraform/*.tfstate.*
-/terraform/.terraform.lock.hcl
+.terraform/
+terraform.tfstate
+terraform.tfstate.*
+crash.log
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
 
-# OS/IDE
-.idea/
-.vscode/
+# OS/editor junk
 .DS_Store
+*.log
