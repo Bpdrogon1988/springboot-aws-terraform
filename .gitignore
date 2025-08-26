@@ -1,0 +1,15 @@
+# Java/Gradle
+/app/build/
+/app/.gradle/
+*.log
+
+# Terraform
+/terraform/.terraform/
+/terraform/*.tfstate
+/terraform/*.tfstate.*
+/terraform/.terraform.lock.hcl
+
+# OS/IDE
+.idea/
+.vscode/
+.DS_Store

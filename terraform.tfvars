@@ -1,0 +1,5 @@
+project_name = "springboot-aws"
+region       = "us-east-1"
+db_name      = "appdb"
+db_user      = "appuser"
+db_password  = "ChangeMeStrong!"
